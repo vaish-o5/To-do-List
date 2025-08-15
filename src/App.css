@@ -1,0 +1,70 @@
+/* src/App.css - Concise Pink/Purple To-Do List */
+
+/* Import Google Font: Quicksand for a softer look */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&display=swap');
+
+/* Global body styles: background gradient and centering */
+body {
+  margin: 0; font-family: 'Quicksand', sans-serif;
+  background: linear-gradient(to bottom right, #fce4ec, #e1bee7);
+  min-height: 100vh; display: flex; justify-content: center; align-items: center;
+}
+
+/* Main App container styling */
+.App {
+  background-color: #fff; border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  padding: 20px; max-width: 400px; width: 100%; text-align: center;
+}
+
+/* H1 title styling */
+.App h1 {
+  font-size: 2em; font-weight: 700; color: #4a148c; margin-bottom: 15px;
+}
+
+/* Cute Bunny Logo (emoji as pseudo-element) */
+.App h1::before {
+  content: '🐇'; font-size: 1.1em; margin-right: 8px;
+}
+
+.App h1::after {
+  content: '🥕';  
+}
+
+/* Form layout */
+form { display: flex; gap: 10px; margin-bottom: 15px; }
+
+/* Input field styling (larger "tab") */
+form input[type='text'] {
+  flex-grow: 1; padding: 12px; border: 1px solid #e1bee7; border-radius: 8px;
+  font-size: 1.1em; color: #424242;
+}
+
+/* Button styling */
+form button {
+  padding: 12px 18px; border: none; border-radius: 8px; font-size: 1.1em;
+  color: white; cursor: pointer;
+  background: linear-gradient(to right, #e91e63, #9c27b0);
+}
+
+/* List styling */
+.outer ul { margin: 0; padding: 0; list-style: none; }
+
+/* Individual To-Do Item styling */
+.outer ul li {
+  padding: 10px 12px; margin-bottom: 8px; font-size: 1em;
+  background-color: #f3e5f5; color: #424242; border-radius: 6px;
+  display: flex; cursor: pointer; justify-content: space-between; align-items: center; 
+}
+
+.completetodo{
+  text-decoration: line-through;
+  color: purple !important;
+  cursor: pointer;
+  background-color: rgb(227, 147, 252) !important;
+}
+
+/* Delete button (x) styling */
+.outer ul li span {
+  color: #e91e63; font-size: 1.3em; cursor: pointer;
+}
+
